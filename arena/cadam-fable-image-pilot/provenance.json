@@ -1,0 +1,14 @@
+{
+  "schema": "makerbench-code-cad-arena-winner-v1",
+  "entrant": "cadam-fable-image",
+  "pipeline": "museum photo -> CADAM (localhost, GPLv3) -> Claude Fable 5 via OpenRouter (anthropic/claude-fable-5) -> BOSL2 OpenSCAD -> in-browser STL export -> mesh_objective_gate",
+  "instrument_id": "sambuca",
+  "context_tier": "image (real museum photo: SambucaPhotobyDonHitchcock_BritishMuseum.jpg)",
+  "conversation": "http://localhost:3000/cadam/editor/49aab846-bd4d-4007-823e-4ef6f24e7dc6",
+  "thinking_seconds": 113,
+  "objective_pass_rate": 0.833333,
+  "failed_sub_scores": ["min_wall (0.0149mm measured vs 1.0mm floor)"],
+  "notes": "Refs makerbench-hwe #609 pilot cell. show_strings=true in export (1.6mm display strings included). Local aiChat.ts patch: providerFor falls back to openrouter when direct keys absent.",
+  "generated": true,
+  "date": "2026-07-02"
+}
